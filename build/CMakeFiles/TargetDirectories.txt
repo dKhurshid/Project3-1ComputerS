@@ -1,0 +1,8 @@
+/mnt/c/Users/dania/OneDrive/Desktop/Computer Sec/project3_part1/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/dania/OneDrive/Desktop/Computer Sec/project3_part1/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/dania/OneDrive/Desktop/Computer Sec/project3_part1/build/Client/CMakeFiles/client_executable.dir
+/mnt/c/Users/dania/OneDrive/Desktop/Computer Sec/project3_part1/build/Client/CMakeFiles/edit_cache.dir
+/mnt/c/Users/dania/OneDrive/Desktop/Computer Sec/project3_part1/build/Client/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/dania/OneDrive/Desktop/Computer Sec/project3_part1/build/Server/CMakeFiles/server_executable.dir
+/mnt/c/Users/dania/OneDrive/Desktop/Computer Sec/project3_part1/build/Server/CMakeFiles/edit_cache.dir
+/mnt/c/Users/dania/OneDrive/Desktop/Computer Sec/project3_part1/build/Server/CMakeFiles/rebuild_cache.dir
